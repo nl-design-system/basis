@@ -22,7 +22,7 @@
     "@changesets/cli": "3.0.1",
     "@nl-design-system/eslint-config": "workspace:*",
     "@nl-design-system/tsconfig": "workspace:*",
-    "@types/node": "24.10.9",
+    "@types/node": "26.6.6",
     "@typescript-eslint/eslint-plugin": "8.54.0",
     "@typescript-eslint/parser": "8.54.0",
     "eslint": "9.39.2",
